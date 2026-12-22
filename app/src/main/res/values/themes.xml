@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ReelMeter" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#15803D</item>
+        <item name="colorPrimaryVariant">#166534</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#F6F7F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
